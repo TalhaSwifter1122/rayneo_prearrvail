@@ -1,0 +1,33 @@
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Android
+.gradle/
+build/
+local.properties
+*.jks
+*.keystore
+.idea/
+
+# Flutter
+.dart_tool/
+.flutter-plugins-dependencies
+
+# Node
+node_modules/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log

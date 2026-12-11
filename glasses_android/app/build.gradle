@@ -1,0 +1,32 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    namespace 'com.example.rayneoglasses'
+    compileSdk 35
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    defaultConfig {
+        applicationId 'com.example.rayneoglasses'
+        minSdk 26
+        targetSdk 32
+        versionCode 1
+        versionName '0.1.0'
+    }
+
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+}
+
+dependencies {
+    implementation 'androidx.core:core-ktx:1.15.0'
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+    implementation 'com.vuzix:sdk-speechrecognitionservice:1.97.1'
+}
